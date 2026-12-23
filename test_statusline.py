@@ -615,6 +615,7 @@ class SubagentRows(unittest.TestCase):
             "anthropic.claude-haiku-4-5-20251001-v1:0": "haiku-4-5",
             "us.anthropic.claude-opus-5-v1:0": "opus-5",
             "global.anthropic.claude-sonnet-5-5-v1": "sonnet-5-5",
+            "us-gov.anthropic.claude-sonnet-5-5-v1:0": "sonnet-5-5",
             "claude-opus-4-5@20251101": "opus-4-5",
             "publishers/anthropic/models/claude-fable-5-2": "fable-5-2",
         }

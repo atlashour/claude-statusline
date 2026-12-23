@@ -99,7 +99,7 @@ def short_model(model_id: str) -> str:
     m = re.sub(r"\[[^\]]*\]$", "", m)                 # [1m] context tag
     m = re.sub(r"@\d{8}$", "", m)                     # vertex @20251001 stamp
     m = re.sub(r"-v\d+(:\d+)?$", "", m)               # bedrock -v1:0 revision
-    m = re.sub(r"^(?:[a-z]{2,6}\.)?(?:anthropic\.)?(?:claude-)?", "", m)   # us./global.anthropic.claude-
+    m = re.sub(r"^(?:[a-z]{2,6}(?:-[a-z]+)?\.)?(?:anthropic\.)?(?:claude-)?", "", m)   # us./us-gov./global.anthropic.claude-
     parts = m.split("-")
     if len(parts) > 1 and parts[-1].isdigit() and len(parts[-1]) == 8:
         parts = parts[:-1]                            # drop a 20251001 stamp
