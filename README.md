@@ -42,8 +42,8 @@ at it (Claude Code 2.1.153 or later):
 }
 ```
 
-On Windows, write the path with forward slashes. Restart Claude Code afterwards; the
-setting is not re-read while a session is open.
+On Windows, write the path with forward slashes. Claude Code picks up the
+change as soon as the file is saved; no restart is needed.
 
 The subagent rows are a mod. Install it at the prompt of a terminal session, answering
 `y` to add the marketplace and then picking a scope:
