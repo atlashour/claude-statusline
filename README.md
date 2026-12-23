@@ -49,7 +49,7 @@ The subagent rows are a mod. Install it at the prompt of a terminal session, ans
 `y` to add the marketplace and then picking a scope:
 
 ```
-/plugin install the-claude-statusline --marketplace Atlashour/claude-statusline
+/plugin install last-mile-gauge --marketplace Atlashour/claude-statusline
 ```
 
 The mod runs the same Python, so the rows need it on `PATH` as `python`, `python3` or
@@ -85,7 +85,7 @@ shows a name set with `--name` or `/rename` on its prompt bar.
 
 ## Subagent rows
 
-The `the-claude-statusline` mod replaces the default rows in the agent panel with rows drawn by
+The `last-mile-gauge` mod replaces the default rows in the agent panel with rows drawn by
 `subagent_statusline.py`. Each row shows a status mark (`▸` running, `·` pending, `◦`
 waiting or idle, `✓` done, `✗` failed or stopped), the label, the model and any explicit
 effort, the tokens used with the same context gauge as the main line, and the

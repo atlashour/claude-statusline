@@ -51,7 +51,7 @@ import unicodedata
 # module on every refresh and never touch git.
 
 # --- Tunables ----------------------------------------------------------------
-VERSION       = "6.2.1"  # reported by --version; never drawn on the line
+VERSION       = "6.3.0"  # reported by --version; never drawn on the line
 SESSION_MAX   = 20       # display cells allowed to the session name
 MODEL_MAX     = 40       # display cells allowed to the model name (it never drops)
 CEILING_ABS   = 500_000  # absolute context ceiling (tokens): red from here, the gauge's end
